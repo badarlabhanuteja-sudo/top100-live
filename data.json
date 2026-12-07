@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29T17:33:18+00:00",
+  "updated": "2026-12-07T14:58:15+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
     {
       "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
       "name": "MrBeast",
-      "subscribers": 528000000,
+      "subscribers": 529000000,
       "avatar": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -132,7 +132,7 @@
     {
       "id": "UCPuEAY09CtdTzFNWuqVZgDw",
       "name": "Topper Guild",
-      "subscribers": 96200000,
+      "subscribers": 96300000,
       "avatar": "https://yt3.ggpht.com/Ce8Rj4Kb89F0zNpA1961oezAXskNSJ9WV_k7fWUAAxRcCzQRUVmwW4S8FhIjwwa4xDpapFJ5Mw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -150,7 +150,7 @@
     {
       "id": "UCL5nlHWXVLeOsSjKH2fhmsg",
       "name": "KL BRO Biju Rithvik",
-      "subscribers": 91600000,
+      "subscribers": 91800000,
       "avatar": "https://yt3.ggpht.com/5Q5NTVd5rWCnzlhJj6L2b_OAFlygH2g0lU9VSkq057jY3zP_Qc-2FO69JIgmLHNAOsnAaqCPvQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -168,13 +168,13 @@
     {
       "id": "UCrnQFuUabBHaw-BRhPo8xEA",
       "name": "ZAMZAM BROTHERS OFFICIAL ",
-      "subscribers": 85000000,
+      "subscribers": 84900000,
       "avatar": "https://yt3.ggpht.com/yQyhrrRGde5ACIIE-HikUvOzbPqecBeO1i1Juunirrf-6nS_w7hH7r-YugC97dtWPXkxfd28H0c=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 87800000,
+      "subscribers": 88200000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -216,13 +216,13 @@
     {
       "id": "UCyagEfIN1okQ-s996XAqCFQ",
       "name": "Zhong",
-      "subscribers": 81700000,
+      "subscribers": 81900000,
       "avatar": "https://yt3.ggpht.com/FKuNOzSM4kV6WgdJK4iJ7mqCJmONtUbY_b52vskqQUYe7kjUB8iUeVMn8lLMzAO8z_YSDm4L=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC295-Dw_tDNtZXFeAPAW6Aw",
       "name": "5-Minute Crafts",
-      "subscribers": 80500000,
+      "subscribers": 80400000,
       "avatar": "https://yt3.ggpht.com/qxMg7xnccD_tt-YtUTTK-ctCtUqUH9d3qKsbqm_DAti0nC7RHVbFlFiC6k8BoNS1O2O4ytAlZiE=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,19 +234,19 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 82700000,
+      "subscribers": 83400000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 77800000,
+      "subscribers": 78000000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC4wEPe5mrHGAUjjTfXH_C-Q",
       "name": "Anaya Kandhal",
-      "subscribers": 76900000,
+      "subscribers": 77100000,
       "avatar": "https://yt3.ggpht.com/Wf_SW1J54YH3ZahhvU7CtF9V_IooNAVzQTkHtgxpHkfJSssWFEs_WR6qXGwieEbvLyUjdNtY=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -282,7 +282,7 @@
     {
       "id": "UC56gTxNs4f9xZ7Pa2i5xNzg",
       "name": "Sony Music India",
-      "subscribers": 73900000,
+      "subscribers": 74000000,
       "avatar": "https://yt3.ggpht.com/42o3XIW1j5zmzsFeZs3ND4QwaXXrnpK9vqftcEuEdbgNhPbltXRktcSmyJ12-gSRqKch93Ir=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -300,13 +300,13 @@
     {
       "id": "UCK1i2UviaXLUNrZlAFpw_jA",
       "name": "El Reino Infantil",
-      "subscribers": 71700000,
-      "avatar": "https://yt3.ggpht.com/zq2FP5rGLW1AZnp5SqYNTc9WHREgdDVuvrzG3ljHrUWBJjGYJote_skOWfmBq9ITf3x5tejnRBU=s240-c-k-c0x00ffffff-no-rj"
+      "subscribers": 71800000,
+      "avatar": "https://yt3.ggpht.com/M86B1wcqxbuR_5e5PYoQ5-125n6o9KWe00gzXxwLNWU6pfl3ox9jxMDV47I-xVn0hArTseoNYQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCOnIJiQuk1fDSp6p1GCZy3A",
       "name": "YOLO AVENTURAS",
-      "subscribers": 71500000,
+      "subscribers": 71600000,
       "avatar": "https://yt3.ggpht.com/HQxiT9cSTTGX3rBWrZB8AQIQv3XW85UfvHnRZh9_R1VeO_UiXe9Ad15VFZKLi27PJ5pggAyPinc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -330,7 +330,7 @@
     {
       "id": "UC1a2ZCw7tugRZYRMnecNj3A",
       "name": "Celine Dept",
-      "subscribers": 68200000,
+      "subscribers": 68300000,
       "avatar": "https://yt3.ggpht.com/sDAm8ocq7opc6Ik08zsZokx_r7KaKGD3bgX-fpV0omhgJS2tYKnD-9XUXqGI_EjxX1mONdwm1Q=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -348,7 +348,7 @@
     {
       "id": "UCNzmmbXIbMzlqE8nD1PBXfg",
       "name": "Dangal TV Channel",
-      "subscribers": 67300000,
+      "subscribers": 67400000,
       "avatar": "https://yt3.ggpht.com/JIt8cyzUH7FSN5h7bnVf1eWt27cHL6USpl_lkrjx3d831K_U1YLQWvrTO5zMokSPhU1F-RRStg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -366,37 +366,37 @@
     {
       "id": "UCRijo3ddMTht_IHyNSNXpNQ",
       "name": "Dude Perfect",
-      "subscribers": 62900000,
+      "subscribers": 63000000,
       "avatar": "https://yt3.ggpht.com/nZRsCgyfOVFhBzY-YFV8AhdMcYAybNZ8uttjcsrUGOnGRSVF5yKqRh6XHIs_o03TcbixvlOZ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC4NALVCmcmL5ntpV0thoH6w",
       "name": "LooLoo Kids - Nursery Rhymes and Children's Songs",
-      "subscribers": 62800000,
+      "subscribers": 62900000,
       "avatar": "https://yt3.ggpht.com/XQ8Z5bwcV4dgjWEYFI1n1M9W2lgEP6RPh8LxqUq6ScFkXWXXwZIz0TTun_B05TTiTvReU5vy=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC0Wju2yvRlfwqraLlz5152Q",
       "name": "PANDA BOI",
-      "subscribers": 62200000,
+      "subscribers": 62300000,
       "avatar": "https://yt3.ggpht.com/Eea7wEGVog5xpo1GAoOwc9hlj31T395FzKUwnUr8VERoO-x0InNVbINT2ron3WrVsqsEbSwo7LU=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC4-79UOlP48-QNGgCko5p2g",
       "name": "MrBeast 2",
-      "subscribers": 63600000,
+      "subscribers": 63800000,
       "avatar": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCF1JIbMUs6uqoZEY1Haw0GQ",
       "name": "Shemaroo",
-      "subscribers": 62400000,
+      "subscribers": 62500000,
       "avatar": "https://yt3.ggpht.com/JwCl4e4Y9wWwXDanCHu7YSjnLF7dfvQNTbRR3mmYK6CDxr7TEj74mbchbrzjQKBGSoRDjxHtfg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 63400000,
+      "subscribers": 63600000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -409,18 +409,18 @@
       "id": "UCRv76wLBC73jiP7LX4C3l8Q",
       "name": "Маша и Медведь",
       "subscribers": 60900000,
-      "avatar": "https://yt3.ggpht.com/hh8gz1c0iBK36y3_wbPHuPr32g3BPwfFn4tAiK6ooUCujR9Bb7k0RiGkE-tW3HtxJDHT0NppubE=s240-c-k-c0x00ffffff-no-rj"
+      "avatar": "https://yt3.ggpht.com/5n9YY5tRPY__DoRTGWehBm_6gPZnsZswArKohygD5VVi3bs88xjlBQ91AZtb-zWTwmwfjdQD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCd5ApCORQsMOZZz5E9oVeFA",
       "name": "Alfredo Larin",
-      "subscribers": 60900000,
+      "subscribers": 61000000,
       "avatar": "https://yt3.ggpht.com/riUnRk7aFeEFY2jTn4YdTgccTWLLF0Ox1rphjruEQawTin6tddLE1C-Jva2T8k_xs6qA1FSbqA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCIPPMRA040LQr5QPyJEbmXA",
       "name": "MrBeast Gaming",
-      "subscribers": 63000000,
+      "subscribers": 63300000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -444,7 +444,7 @@
     {
       "id": "UCqJ5zFEED1hWs0KNQCQuYdQ",
       "name": "Mikecrack",
-      "subscribers": 58700000,
+      "subscribers": 58800000,
       "avatar": "https://yt3.ggpht.com/fuDBmMf8vPJYWpka58XVVY9Y2g8C9XaZMQtEoFUY05VLFP-Dz64A_-n_XvWfUPb_W79NB3Xz5g=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -504,19 +504,19 @@
     {
       "id": "UCzoUWqjCbcfWFdOMvoep8FA",
       "name": "Juan De Dios Pantoja",
-      "subscribers": 57200000,
+      "subscribers": 57300000,
       "avatar": "https://yt3.ggpht.com/En0s2T-YxAm-uqrG-7ND0tcj7skVFzkN_LF0w2E_drO0bxW4nC4SppGQEv53wKoCUsBn9UAU3g=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCu59yAFE8fM0sVNTipR4edw",
       "name": "Masha and The Bear",
       "subscribers": 55800000,
-      "avatar": "https://yt3.ggpht.com/HOovWxotscnUXBAdVGlmMd1UMdnLOMpbqdQIOx_Xaq5_uw6NIPOnFgZCzNvLTpMvGQ3HWTGk1Q=s240-c-k-c0x00ffffff-no-rj"
+      "avatar": "https://yt3.ggpht.com/Jam8KxeTl7H1i_FG1pZe2SqVePVmGmGhXxxTQ7BoMCrZ3Re0aDfmPXThFsj3xMfg6mCN5CJmxGc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
       "name": "HUM TV",
-      "subscribers": 55700000,
+      "subscribers": 55800000,
       "avatar": "https://yt3.ggpht.com/zA-EJBUBG8nI8atakCCYgxw6c42fzoxDgIK_3bao7CRZaOR3aBc02VciNymKFMJxYPmQKnnL=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -540,19 +540,19 @@
     {
       "id": "UCYLNGLIzMhRTi6ZOLjAPSmw",
       "name": "Shakira",
-      "subscribers": 54600000,
+      "subscribers": 54700000,
       "avatar": "https://yt3.ggpht.com/FhrbXrCCkXlRFrTlJR6uZMzZO0PvnUoQdqK2b920BF6IjDsScsYwixMcLQHtwDy-CnWAWB0yiD4=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCe6n0z9UbsxYCS8P83f84tw",
       "name": "Sierra & Rhia FAM",
-      "subscribers": 55300000,
+      "subscribers": 55400000,
       "avatar": "https://yt3.ggpht.com/22KWq5Yhu83VPw7IVzKltoTktVVPzE0uS3ypEs3NkOpvKIkgjddQYQuLQB3vzOrJv1yunb-f=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCRm96I5kmb_iGFofE5N691w",
       "name": "T-Series Bollywood Classics",
-      "subscribers": 54400000,
+      "subscribers": 54500000,
       "avatar": "https://yt3.ggpht.com/gmC_qPleYtmSRfm2cpMMFARltMfwoCr9ZqhDe3Y9flc1kb9a5jLSFJShvhHgP0QipA5X5ZV0BQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -576,13 +576,13 @@
     {
       "id": "UCyI6QRxXArFsfWlMdvoG2hw",
       "name": "Karla Bustillos",
-      "subscribers": 54000000,
+      "subscribers": 54100000,
       "avatar": "https://yt3.ggpht.com/bzwZa2MXC9ZEyfYPSsLvg-LOUTQ2Q8E0QnTs512qmy6adr7Vm8thj8Ri05OEB6Hz_Nmso05CidM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCX8pnu3DYUnx8qy8V_c6oHg",
       "name": "Techno Gamerz",
-      "subscribers": 54100000,
+      "subscribers": 54200000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSh0doIgogNhhpzLcRYEMRorZefkBUe_6LYOWnLgzSyFc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -600,7 +600,7 @@
     {
       "id": "UCbGPgvNunvclTypPtL3sa0w",
       "name": "BEN EAGLE",
-      "subscribers": 53100000,
+      "subscribers": 53200000,
       "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
     }
   ]
