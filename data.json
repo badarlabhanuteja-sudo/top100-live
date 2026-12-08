@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-08T04:15:18+00:00",
+  "updated": "2026-12-08T15:41:48+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
     {
       "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
       "name": "MrBeast",
-      "subscribers": 529000000,
+      "subscribers": 530000000,
       "avatar": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -168,7 +168,7 @@
     {
       "id": "UCrnQFuUabBHaw-BRhPo8xEA",
       "name": "ZAMZAM BROTHERS OFFICIAL ",
-      "subscribers": 84900000,
+      "subscribers": 85000000,
       "avatar": "https://yt3.ggpht.com/yQyhrrRGde5ACIIE-HikUvOzbPqecBeO1i1Juunirrf-6nS_w7hH7r-YugC97dtWPXkxfd28H0c=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -228,7 +228,7 @@
     {
       "id": "UCIwFjwMjI0y7PDBVEO9-bkQ",
       "name": "Justin Bieber",
-      "subscribers": 79700000,
+      "subscribers": 79800000,
       "avatar": "https://yt3.ggpht.com/4Mz5el_eyeB5cBod2jHMV-CC3fYiuSmDuCT9A9tGyYh03KQyVdrP04KYYMttZItBCtn4kfef=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -270,7 +270,7 @@
     {
       "id": "UCe9JSDmyqNgA_l2BzGHq1Ug",
       "name": "HAR PAL GEO",
-      "subscribers": 74700000,
+      "subscribers": 74800000,
       "avatar": "https://yt3.ggpht.com/gmRmvRYUHVbi2YnWiM_RbJtwPMkKK_WJfsWYINioLLVutKiQ5_Yf1xbGY57qGJydAY7zNuRp6Q=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -468,7 +468,7 @@
     {
       "id": "UC9CoOnJkIBMdeijd9qYoT_g",
       "name": "Ariana Grande",
-      "subscribers": 58400000,
+      "subscribers": 58500000,
       "avatar": "https://yt3.ggpht.com/hK5f1t-mCu2WrNg3WPSrS5rySMl-wT0z3wNZuIWvC3gPtM4glWNszP0LthUxBcZVxgWVs6rq=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,23 +605,35 @@
     }
   ],
   "trends": {
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 83400000,
-      "after": 83500000,
-      "from": "2026-12-07T16:18:19+00:00",
-      "to": "2026-12-08T04:15:18+00:00"
+    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
+      "before": 529000000,
+      "after": 530000000,
+      "from": "2026-12-08T04:15:18+00:00",
+      "to": "2026-12-08T15:41:48+00:00"
     },
-    "UCVNouUw3d3l5JYVCxhAQXKA": {
-      "before": 78000000,
-      "after": 78100000,
-      "from": "2026-12-07T16:18:19+00:00",
-      "to": "2026-12-08T04:15:18+00:00"
+    "UCrnQFuUabBHaw-BRhPo8xEA": {
+      "before": 84900000,
+      "after": 85000000,
+      "from": "2026-12-08T04:15:18+00:00",
+      "to": "2026-12-08T15:41:48+00:00"
     },
-    "UC_A7K2dXFsTMAciGmnNxy-Q": {
-      "before": 65800000,
-      "after": 65900000,
-      "from": "2026-12-07T16:18:19+00:00",
-      "to": "2026-12-08T04:15:18+00:00"
+    "UCIwFjwMjI0y7PDBVEO9-bkQ": {
+      "before": 79700000,
+      "after": 79800000,
+      "from": "2026-12-08T04:15:18+00:00",
+      "to": "2026-12-08T15:41:48+00:00"
+    },
+    "UCe9JSDmyqNgA_l2BzGHq1Ug": {
+      "before": 74700000,
+      "after": 74800000,
+      "from": "2026-12-08T04:15:18+00:00",
+      "to": "2026-12-08T15:41:48+00:00"
+    },
+    "UC9CoOnJkIBMdeijd9qYoT_g": {
+      "before": 58400000,
+      "after": 58500000,
+      "from": "2026-12-08T04:15:18+00:00",
+      "to": "2026-12-08T15:41:48+00:00"
     }
   }
 }
