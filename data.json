@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:18:19+00:00",
+  "updated": "2026-12-08T04:15:18+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,13 +234,13 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 83400000,
+      "subscribers": 83500000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78000000,
+      "subscribers": 78100000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -354,7 +354,7 @@
     {
       "id": "UC_A7K2dXFsTMAciGmnNxy-Q",
       "name": "Saregama Music",
-      "subscribers": 65800000,
+      "subscribers": 65900000,
       "avatar": "https://yt3.ggpht.com/kzVDg0rujy7laR7qjVTsa7GaiJd6WkQrSlJxDNrhzakH7681kmv7tnoF7VaDmixuYs59QuED8A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -604,5 +604,24 @@
       "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
-  "trends": {}
+  "trends": {
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 83400000,
+      "after": 83500000,
+      "from": "2026-12-07T16:18:19+00:00",
+      "to": "2026-12-08T04:15:18+00:00"
+    },
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78000000,
+      "after": 78100000,
+      "from": "2026-12-07T16:18:19+00:00",
+      "to": "2026-12-08T04:15:18+00:00"
+    },
+    "UC_A7K2dXFsTMAciGmnNxy-Q": {
+      "before": 65800000,
+      "after": 65900000,
+      "from": "2026-12-07T16:18:19+00:00",
+      "to": "2026-12-08T04:15:18+00:00"
+    }
+  }
 }
