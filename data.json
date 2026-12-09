@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T15:41:48+00:00",
+  "updated": "2026-12-09T01:28:06+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -168,7 +168,7 @@
     {
       "id": "UCrnQFuUabBHaw-BRhPo8xEA",
       "name": "ZAMZAM BROTHERS OFFICIAL ",
-      "subscribers": 85000000,
+      "subscribers": 84900000,
       "avatar": "https://yt3.ggpht.com/yQyhrrRGde5ACIIE-HikUvOzbPqecBeO1i1Juunirrf-6nS_w7hH7r-YugC97dtWPXkxfd28H0c=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 63600000,
+      "subscribers": 63700000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -420,7 +420,7 @@
     {
       "id": "UCIPPMRA040LQr5QPyJEbmXA",
       "name": "MrBeast Gaming",
-      "subscribers": 63300000,
+      "subscribers": 63400000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,35 +605,23 @@
     }
   ],
   "trends": {
-    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
-      "before": 529000000,
-      "after": 530000000,
-      "from": "2026-12-08T04:15:18+00:00",
-      "to": "2026-12-08T15:41:48+00:00"
-    },
     "UCrnQFuUabBHaw-BRhPo8xEA": {
-      "before": 84900000,
-      "after": 85000000,
-      "from": "2026-12-08T04:15:18+00:00",
-      "to": "2026-12-08T15:41:48+00:00"
+      "before": 85000000,
+      "after": 84900000,
+      "from": "2026-12-08T15:41:48+00:00",
+      "to": "2026-12-09T01:28:06+00:00"
     },
-    "UCIwFjwMjI0y7PDBVEO9-bkQ": {
-      "before": 79700000,
-      "after": 79800000,
-      "from": "2026-12-08T04:15:18+00:00",
-      "to": "2026-12-08T15:41:48+00:00"
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 63600000,
+      "after": 63700000,
+      "from": "2026-12-08T15:41:48+00:00",
+      "to": "2026-12-09T01:28:06+00:00"
     },
-    "UCe9JSDmyqNgA_l2BzGHq1Ug": {
-      "before": 74700000,
-      "after": 74800000,
-      "from": "2026-12-08T04:15:18+00:00",
-      "to": "2026-12-08T15:41:48+00:00"
-    },
-    "UC9CoOnJkIBMdeijd9qYoT_g": {
-      "before": 58400000,
-      "after": 58500000,
-      "from": "2026-12-08T04:15:18+00:00",
-      "to": "2026-12-08T15:41:48+00:00"
+    "UCIPPMRA040LQr5QPyJEbmXA": {
+      "before": 63300000,
+      "after": 63400000,
+      "from": "2026-12-08T15:41:48+00:00",
+      "to": "2026-12-09T01:28:06+00:00"
     }
   }
 }
