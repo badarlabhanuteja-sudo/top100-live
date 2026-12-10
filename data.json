@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T04:33:24+00:00",
+  "updated": "2026-12-10T20:20:07+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -216,7 +216,7 @@
     {
       "id": "UCyagEfIN1okQ-s996XAqCFQ",
       "name": "Zhong",
-      "subscribers": 81900000,
+      "subscribers": 82000000,
       "avatar": "https://yt3.ggpht.com/FKuNOzSM4kV6WgdJK4iJ7mqCJmONtUbY_b52vskqQUYe7kjUB8iUeVMn8lLMzAO8z_YSDm4L=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -534,7 +534,7 @@
     {
       "id": "UCQ7x25F6YXY9DvGeHFxLhRQ",
       "name": "shfa2 - شفا",
-      "subscribers": 54500000,
+      "subscribers": 54600000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lWrQQZF3PDlmxwKs--h7h6yx4OgrTsD0eTL5IpnFRiOFM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -588,7 +588,7 @@
     {
       "id": "UCSiDGb0MnHFGjs4E2WKvShw",
       "name": "MR. INDIAN HACKER",
-      "subscribers": 54200000,
+      "subscribers": 54300000,
       "avatar": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,35 +605,23 @@
     }
   ],
   "trends": {
-    "UCppHT7SZKKvar4Oc9J4oljQ": {
-      "before": 99600000,
-      "after": 99700000,
-      "from": "2026-12-09T13:32:53+00:00",
-      "to": "2026-12-10T04:33:24+00:00"
+    "UCyagEfIN1okQ-s996XAqCFQ": {
+      "before": 81900000,
+      "after": 82000000,
+      "from": "2026-12-10T04:33:24+00:00",
+      "to": "2026-12-10T20:20:07+00:00"
     },
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 91800000,
-      "after": 91900000,
-      "from": "2026-12-09T13:32:53+00:00",
-      "to": "2026-12-10T04:33:24+00:00"
+    "UCQ7x25F6YXY9DvGeHFxLhRQ": {
+      "before": 54500000,
+      "after": 54600000,
+      "from": "2026-12-10T04:33:24+00:00",
+      "to": "2026-12-10T20:20:07+00:00"
     },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 83500000,
-      "after": 83600000,
-      "from": "2026-12-09T13:32:53+00:00",
-      "to": "2026-12-10T04:33:24+00:00"
-    },
-    "UCe6n0z9UbsxYCS8P83f84tw": {
-      "before": 55400000,
-      "after": 55500000,
-      "from": "2026-12-09T13:32:53+00:00",
-      "to": "2026-12-10T04:33:24+00:00"
-    },
-    "UCyI6QRxXArFsfWlMdvoG2hw": {
-      "before": 54100000,
-      "after": 54200000,
-      "from": "2026-12-09T13:32:53+00:00",
-      "to": "2026-12-10T04:33:24+00:00"
+    "UCSiDGb0MnHFGjs4E2WKvShw": {
+      "before": 54200000,
+      "after": 54300000,
+      "from": "2026-12-10T04:33:24+00:00",
+      "to": "2026-12-10T20:20:07+00:00"
     }
   }
 }
