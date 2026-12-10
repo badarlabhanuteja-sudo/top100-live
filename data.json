@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T13:32:53+00:00",
+  "updated": "2026-12-10T04:33:24+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -120,7 +120,7 @@
     {
       "id": "UCppHT7SZKKvar4Oc9J4oljQ",
       "name": "Zee TV",
-      "subscribers": 99600000,
+      "subscribers": 99700000,
       "avatar": "https://yt3.ggpht.com/azn2b7O1Xx3JXUYAQ3XqdFl3bvhrcVhumeccIFs6N-VxhrUdhachSlZFCZlM26NEdEvU06mpS2U=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -150,7 +150,7 @@
     {
       "id": "UCL5nlHWXVLeOsSjKH2fhmsg",
       "name": "KL BRO Biju Rithvik",
-      "subscribers": 91800000,
+      "subscribers": 91900000,
       "avatar": "https://yt3.ggpht.com/5Q5NTVd5rWCnzlhJj6L2b_OAFlygH2g0lU9VSkq057jY3zP_Qc-2FO69JIgmLHNAOsnAaqCPvQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 83500000,
+      "subscribers": 83600000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -546,7 +546,7 @@
     {
       "id": "UCe6n0z9UbsxYCS8P83f84tw",
       "name": "Sierra & Rhia FAM",
-      "subscribers": 55400000,
+      "subscribers": 55500000,
       "avatar": "https://yt3.ggpht.com/22KWq5Yhu83VPw7IVzKltoTktVVPzE0uS3ypEs3NkOpvKIkgjddQYQuLQB3vzOrJv1yunb-f=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -576,7 +576,7 @@
     {
       "id": "UCyI6QRxXArFsfWlMdvoG2hw",
       "name": "Karla Bustillos",
-      "subscribers": 54100000,
+      "subscribers": 54200000,
       "avatar": "https://yt3.ggpht.com/bzwZa2MXC9ZEyfYPSsLvg-LOUTQ2Q8E0QnTs512qmy6adr7Vm8thj8Ri05OEB6Hz_Nmso05CidM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,35 @@
     }
   ],
   "trends": {
-    "UC4-79UOlP48-QNGgCko5p2g": {
-      "before": 63800000,
-      "after": 63900000,
-      "from": "2026-12-09T01:28:06+00:00",
-      "to": "2026-12-09T13:32:53+00:00"
+    "UCppHT7SZKKvar4Oc9J4oljQ": {
+      "before": 99600000,
+      "after": 99700000,
+      "from": "2026-12-09T13:32:53+00:00",
+      "to": "2026-12-10T04:33:24+00:00"
+    },
+    "UCL5nlHWXVLeOsSjKH2fhmsg": {
+      "before": 91800000,
+      "after": 91900000,
+      "from": "2026-12-09T13:32:53+00:00",
+      "to": "2026-12-10T04:33:24+00:00"
+    },
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 83500000,
+      "after": 83600000,
+      "from": "2026-12-09T13:32:53+00:00",
+      "to": "2026-12-10T04:33:24+00:00"
+    },
+    "UCe6n0z9UbsxYCS8P83f84tw": {
+      "before": 55400000,
+      "after": 55500000,
+      "from": "2026-12-09T13:32:53+00:00",
+      "to": "2026-12-10T04:33:24+00:00"
+    },
+    "UCyI6QRxXArFsfWlMdvoG2hw": {
+      "before": 54100000,
+      "after": 54200000,
+      "from": "2026-12-09T13:32:53+00:00",
+      "to": "2026-12-10T04:33:24+00:00"
     }
   }
 }
