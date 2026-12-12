@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T10:35:12+00:00",
+  "updated": "2026-12-12T03:47:26+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -156,7 +156,7 @@
     {
       "id": "UCLkAepWjdylmXSltofFvsYQ",
       "name": "BANGTANTV",
-      "subscribers": 86600000,
+      "subscribers": 86700000,
       "avatar": "https://yt3.ggpht.com/J3Cj1Pc8AIDgTnVrOEv8lnYTTu3uYFpj6al0boNBHjLS0SRyiKy75XkC_O3ocsBN4_sg9Q_cEA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,19 +234,19 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 83700000,
+      "subscribers": 83800000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78100000,
+      "subscribers": 78200000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC4wEPe5mrHGAUjjTfXH_C-Q",
       "name": "Anaya Kandhal",
-      "subscribers": 77100000,
+      "subscribers": 77200000,
       "avatar": "https://yt3.ggpht.com/Wf_SW1J54YH3ZahhvU7CtF9V_IooNAVzQTkHtgxpHkfJSssWFEs_WR6qXGwieEbvLyUjdNtY=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -318,7 +318,7 @@
     {
       "id": "UC4JCksJF76g_MdzPVBJoC3Q",
       "name": "ARY Digital HD",
-      "subscribers": 69000000,
+      "subscribers": 69100000,
       "avatar": "https://yt3.ggpht.com/PAv0BKK9dpn11mR17lPYAbQ0bawSxYcj3rRHKDFVgUs7XehkhgrfDqCy2W9hS7PPsDZaSuJDEQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -384,7 +384,7 @@
     {
       "id": "UC4-79UOlP48-QNGgCko5p2g",
       "name": "MrBeast 2",
-      "subscribers": 63900000,
+      "subscribers": 64000000,
       "avatar": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,34 +606,40 @@
   ],
   "trends": {
     "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 83600000,
-      "after": 83700000,
-      "from": "2026-12-10T20:20:07+00:00",
-      "to": "2026-12-11T10:35:12+00:00"
+      "before": 83700000,
+      "after": 83800000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
     },
-    "UC56gTxNs4f9xZ7Pa2i5xNzg": {
-      "before": 74000000,
-      "after": 74100000,
-      "from": "2026-12-10T20:20:07+00:00",
-      "to": "2026-12-11T10:35:12+00:00"
+    "UCLkAepWjdylmXSltofFvsYQ": {
+      "before": 86600000,
+      "after": 86700000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
     },
-    "UCNzmmbXIbMzlqE8nD1PBXfg": {
-      "before": 67400000,
-      "after": 67500000,
-      "from": "2026-12-10T20:20:07+00:00",
-      "to": "2026-12-11T10:35:12+00:00"
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78100000,
+      "after": 78200000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
     },
-    "UCWsDFcIhY2DBi3GB5uykGXA": {
-      "before": 63700000,
-      "after": 63800000,
-      "from": "2026-12-10T20:20:07+00:00",
-      "to": "2026-12-11T10:35:12+00:00"
+    "UC4wEPe5mrHGAUjjTfXH_C-Q": {
+      "before": 77100000,
+      "after": 77200000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
     },
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 63400000,
-      "after": 63500000,
-      "from": "2026-12-10T20:20:07+00:00",
-      "to": "2026-12-11T10:35:12+00:00"
+    "UC4JCksJF76g_MdzPVBJoC3Q": {
+      "before": 69000000,
+      "after": 69100000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
+    },
+    "UC4-79UOlP48-QNGgCko5p2g": {
+      "before": 63900000,
+      "after": 64000000,
+      "from": "2026-12-11T10:35:12+00:00",
+      "to": "2026-12-12T03:47:26+00:00"
     }
   }
 }
