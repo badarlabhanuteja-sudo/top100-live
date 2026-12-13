@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T18:59:58+00:00",
+  "updated": "2026-12-13T07:56:48+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 83800000,
+      "subscribers": 83900000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -558,7 +558,7 @@
     {
       "id": "UCWi_65E_L8tQZ34C6wVAlpQ",
       "name": "Ishtar Music",
-      "subscribers": 54200000,
+      "subscribers": 54300000,
       "avatar": "https://yt3.ggpht.com/_2stKAroIlWX3mlvvTTtrUhZHkgK9GaIlJNsBTsces6EhFTvFN9Hqt5kNJZW_FHyDBIz3JJA4g=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -570,7 +570,7 @@
     {
       "id": "UCmBA_wu8xGg1OfOkfW13Q0Q",
       "name": "Bad Bunny",
-      "subscribers": 53400000,
+      "subscribers": 53500000,
       "avatar": "https://yt3.ggpht.com/Ys37SrZ6B7RUW8_X3YvQet7VCFNnWa5C5PXe09OgIoY9UkTt1GpP_zap1-w2VF5gZcyS5xQmbJs=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,23 @@
     }
   ],
   "trends": {
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 91900000,
-      "after": 92000000,
-      "from": "2026-12-12T03:47:26+00:00",
-      "to": "2026-12-12T18:59:58+00:00"
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 83800000,
+      "after": 83900000,
+      "from": "2026-12-12T18:59:58+00:00",
+      "to": "2026-12-13T07:56:48+00:00"
     },
-    "UCaayLD9i5x4MmIoVZxXSv_g": {
-      "before": 83700000,
-      "after": 83800000,
-      "from": "2026-12-12T03:47:26+00:00",
-      "to": "2026-12-12T18:59:58+00:00"
+    "UCWi_65E_L8tQZ34C6wVAlpQ": {
+      "before": 54200000,
+      "after": 54300000,
+      "from": "2026-12-12T18:59:58+00:00",
+      "to": "2026-12-13T07:56:48+00:00"
     },
-    "UCOnIJiQuk1fDSp6p1GCZy3A": {
-      "before": 71600000,
-      "after": 71700000,
-      "from": "2026-12-12T03:47:26+00:00",
-      "to": "2026-12-12T18:59:58+00:00"
-    },
-    "UCd5ApCORQsMOZZz5E9oVeFA": {
-      "before": 61000000,
-      "after": 61100000,
-      "from": "2026-12-12T03:47:26+00:00",
-      "to": "2026-12-12T18:59:58+00:00"
+    "UCmBA_wu8xGg1OfOkfW13Q0Q": {
+      "before": 53400000,
+      "after": 53500000,
+      "from": "2026-12-12T18:59:58+00:00",
+      "to": "2026-12-13T07:56:48+00:00"
     }
   }
 }
