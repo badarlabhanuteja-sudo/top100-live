@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:16:23+00:00",
+  "updated": "2026-12-16T22:41:10+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -348,7 +348,7 @@
     {
       "id": "UCNzmmbXIbMzlqE8nD1PBXfg",
       "name": "Dangal TV Channel",
-      "subscribers": 67500000,
+      "subscribers": 67600000,
       "avatar": "https://yt3.ggpht.com/JIt8cyzUH7FSN5h7bnVf1eWt27cHL6USpl_lkrjx3d831K_U1YLQWvrTO5zMokSPhU1F-RRStg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -360,7 +360,7 @@
     {
       "id": "UCqECaJ8Gagnn7YCbPEzWH6g",
       "name": "Taylor Swift",
-      "subscribers": 63500000,
+      "subscribers": 63600000,
       "avatar": "https://yt3.ggpht.com/5cW4-NDteLLBaWpsjSirr7EmaOKtFGyX8PG2-6Xx7RELneLZe50Y5Bv9oEothnH9BOqxUpClfA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,17 @@
     }
   ],
   "trends": {
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 88400000,
-      "after": 88500000,
-      "from": "2026-12-16T03:58:01+00:00",
-      "to": "2026-12-16T15:16:23+00:00"
+    "UCNzmmbXIbMzlqE8nD1PBXfg": {
+      "before": 67500000,
+      "after": 67600000,
+      "from": "2026-12-16T15:16:23+00:00",
+      "to": "2026-12-16T22:41:10+00:00"
     },
-    "UC22nIfOTM7KLIQuFGMKzQbg": {
-      "before": 71200000,
-      "after": 71300000,
-      "from": "2026-12-16T03:58:01+00:00",
-      "to": "2026-12-16T15:16:23+00:00"
-    },
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 63600000,
-      "after": 63700000,
-      "from": "2026-12-16T03:58:01+00:00",
-      "to": "2026-12-16T15:16:23+00:00"
-    },
-    "UCbGPgvNunvclTypPtL3sa0w": {
-      "before": 53200000,
-      "after": 53300000,
-      "from": "2026-12-16T03:58:01+00:00",
-      "to": "2026-12-16T15:16:23+00:00"
+    "UCqECaJ8Gagnn7YCbPEzWH6g": {
+      "before": 63500000,
+      "after": 63600000,
+      "from": "2026-12-16T15:16:23+00:00",
+      "to": "2026-12-16T22:41:10+00:00"
     }
   }
 }
