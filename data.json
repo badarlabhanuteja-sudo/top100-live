@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T22:41:10+00:00",
+  "updated": "2026-12-17T02:52:57+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -174,7 +174,7 @@
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 88500000,
+      "subscribers": 88600000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,11 @@
     }
   ],
   "trends": {
-    "UCNzmmbXIbMzlqE8nD1PBXfg": {
-      "before": 67500000,
-      "after": 67600000,
-      "from": "2026-12-16T15:16:23+00:00",
-      "to": "2026-12-16T22:41:10+00:00"
-    },
-    "UCqECaJ8Gagnn7YCbPEzWH6g": {
-      "before": 63500000,
-      "after": 63600000,
-      "from": "2026-12-16T15:16:23+00:00",
-      "to": "2026-12-16T22:41:10+00:00"
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "before": 88500000,
+      "after": 88600000,
+      "from": "2026-12-16T22:41:10+00:00",
+      "to": "2026-12-17T02:52:57+00:00"
     }
   }
 }
