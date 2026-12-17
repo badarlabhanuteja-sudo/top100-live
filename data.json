@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:06:31+00:00",
+  "updated": "2026-12-17T20:37:40+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -18,7 +18,7 @@
     {
       "id": "UCbCmjCuTUZos6Inko4u57UQ",
       "name": "Cocomelon - Nursery Rhymes",
-      "subscribers": 204000000,
+      "subscribers": 203000000,
       "avatar": "https://yt3.ggpht.com/yiljI_XQcX8X0p_E2S0APGrUs7tHBMukf5_3dhVzhbH-z5uhzpt88tUopQa7ngVwO1nGAAnr6A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -360,7 +360,7 @@
     {
       "id": "UCqECaJ8Gagnn7YCbPEzWH6g",
       "name": "Taylor Swift",
-      "subscribers": 63600000,
+      "subscribers": 63500000,
       "avatar": "https://yt3.ggpht.com/5cW4-NDteLLBaWpsjSirr7EmaOKtFGyX8PG2-6Xx7RELneLZe50Y5Bv9oEothnH9BOqxUpClfA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,34 +606,16 @@
   ],
   "trends": {
     "UCqECaJ8Gagnn7YCbPEzWH6g": {
-      "before": 63500000,
-      "after": 63600000,
-      "from": "2026-12-17T09:36:35+00:00",
-      "to": "2026-12-17T16:06:31+00:00"
+      "before": 63600000,
+      "after": 63500000,
+      "from": "2026-12-17T16:06:31+00:00",
+      "to": "2026-12-17T20:37:40+00:00"
     },
     "UCbCmjCuTUZos6Inko4u57UQ": {
-      "before": 203000000,
-      "after": 204000000,
-      "from": "2026-12-17T09:36:35+00:00",
-      "to": "2026-12-17T16:06:31+00:00"
-    },
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 88600000,
-      "after": 88700000,
-      "from": "2026-12-17T09:36:35+00:00",
-      "to": "2026-12-17T16:06:31+00:00"
-    },
-    "UCJrDMFOdv1I2k8n9oK_V21w": {
-      "before": 82900000,
-      "after": 83000000,
-      "from": "2026-12-17T09:36:35+00:00",
-      "to": "2026-12-17T16:06:31+00:00"
-    },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 84100000,
-      "after": 84200000,
-      "from": "2026-12-17T09:36:35+00:00",
-      "to": "2026-12-17T16:06:31+00:00"
+      "before": 204000000,
+      "after": 203000000,
+      "from": "2026-12-17T16:06:31+00:00",
+      "to": "2026-12-17T20:37:40+00:00"
     }
   }
 }
