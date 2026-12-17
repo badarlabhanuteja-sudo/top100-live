@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T20:37:40+00:00",
+  "updated": "2026-12-17T23:56:10+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -204,7 +204,7 @@
     {
       "id": "UCJrDMFOdv1I2k8n9oK_V21w",
       "name": "Tips Official",
-      "subscribers": 83000000,
+      "subscribers": 82900000,
       "avatar": "https://yt3.ggpht.com/zSQrmF-U4JwDv9QalTMOuEEWjGDjM9LvNgahKGGks6WKhe6XEOFf2C4ErQ-1-J9o2wFrHtIw5A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,11 @@
     }
   ],
   "trends": {
-    "UCqECaJ8Gagnn7YCbPEzWH6g": {
-      "before": 63600000,
-      "after": 63500000,
-      "from": "2026-12-17T16:06:31+00:00",
-      "to": "2026-12-17T20:37:40+00:00"
-    },
-    "UCbCmjCuTUZos6Inko4u57UQ": {
-      "before": 204000000,
-      "after": 203000000,
-      "from": "2026-12-17T16:06:31+00:00",
-      "to": "2026-12-17T20:37:40+00:00"
+    "UCJrDMFOdv1I2k8n9oK_V21w": {
+      "before": 83000000,
+      "after": 82900000,
+      "from": "2026-12-17T20:37:40+00:00",
+      "to": "2026-12-17T23:56:10+00:00"
     }
   }
 }
