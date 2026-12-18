@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:49:54+00:00",
+  "updated": "2026-12-18T21:03:06+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -444,7 +444,7 @@
     {
       "id": "UCqJ5zFEED1hWs0KNQCQuYdQ",
       "name": "Mikecrack",
-      "subscribers": 58800000,
+      "subscribers": 58900000,
       "avatar": "https://yt3.ggpht.com/fuDBmMf8vPJYWpka58XVVY9Y2g8C9XaZMQtEoFUY05VLFP-Dz64A_-n_XvWfUPb_W79NB3Xz5g=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -552,7 +552,7 @@
     {
       "id": "UCRm96I5kmb_iGFofE5N691w",
       "name": "T-Series Bollywood Classics",
-      "subscribers": 54500000,
+      "subscribers": 54600000,
       "avatar": "https://yt3.ggpht.com/gmC_qPleYtmSRfm2cpMMFARltMfwoCr9ZqhDe3Y9flc1kb9a5jLSFJShvhHgP0QipA5X5ZV0BQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -576,7 +576,7 @@
     {
       "id": "UCyI6QRxXArFsfWlMdvoG2hw",
       "name": "Karla Bustillos",
-      "subscribers": 54200000,
+      "subscribers": 54300000,
       "avatar": "https://yt3.ggpht.com/bzwZa2MXC9ZEyfYPSsLvg-LOUTQ2Q8E0QnTs512qmy6adr7Vm8thj8Ri05OEB6Hz_Nmso05CidM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,23 @@
     }
   ],
   "trends": {
-    "UCVNouUw3d3l5JYVCxhAQXKA": {
-      "before": 78300000,
-      "after": 78400000,
-      "from": "2026-12-18T11:11:40+00:00",
-      "to": "2026-12-18T16:49:54+00:00"
+    "UCqJ5zFEED1hWs0KNQCQuYdQ": {
+      "before": 58800000,
+      "after": 58900000,
+      "from": "2026-12-18T16:49:54+00:00",
+      "to": "2026-12-18T21:03:06+00:00"
     },
-    "UC56gTxNs4f9xZ7Pa2i5xNzg": {
-      "before": 74100000,
-      "after": 74200000,
-      "from": "2026-12-18T11:11:40+00:00",
-      "to": "2026-12-18T16:49:54+00:00"
+    "UCRm96I5kmb_iGFofE5N691w": {
+      "before": 54500000,
+      "after": 54600000,
+      "from": "2026-12-18T16:49:54+00:00",
+      "to": "2026-12-18T21:03:06+00:00"
+    },
+    "UCyI6QRxXArFsfWlMdvoG2hw": {
+      "before": 54200000,
+      "after": 54300000,
+      "from": "2026-12-18T16:49:54+00:00",
+      "to": "2026-12-18T21:03:06+00:00"
     }
   }
 }
