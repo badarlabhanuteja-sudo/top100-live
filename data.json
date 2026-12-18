@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T11:11:40+00:00",
+  "updated": "2026-12-18T16:49:54+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -240,7 +240,7 @@
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78300000,
+      "subscribers": 78400000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -282,7 +282,7 @@
     {
       "id": "UC56gTxNs4f9xZ7Pa2i5xNzg",
       "name": "Sony Music India",
-      "subscribers": 74100000,
+      "subscribers": 74200000,
       "avatar": "https://yt3.ggpht.com/42o3XIW1j5zmzsFeZs3ND4QwaXXrnpK9vqftcEuEdbgNhPbltXRktcSmyJ12-gSRqKch93Ir=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,35 +605,17 @@
     }
   ],
   "trends": {
-    "UCbCmjCuTUZos6Inko4u57UQ": {
-      "before": 203000000,
-      "after": 204000000,
-      "from": "2026-12-18T05:01:56+00:00",
-      "to": "2026-12-18T11:11:40+00:00"
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78300000,
+      "after": 78400000,
+      "from": "2026-12-18T11:11:40+00:00",
+      "to": "2026-12-18T16:49:54+00:00"
     },
-    "UCcdwLMPsaU2ezNSJU1nFoBQ": {
-      "before": 85500000,
-      "after": 85600000,
-      "from": "2026-12-18T05:01:56+00:00",
-      "to": "2026-12-18T11:11:40+00:00"
-    },
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 88700000,
-      "after": 88800000,
-      "from": "2026-12-18T05:01:56+00:00",
-      "to": "2026-12-18T11:11:40+00:00"
-    },
-    "UCqECaJ8Gagnn7YCbPEzWH6g": {
-      "before": 63500000,
-      "after": 63600000,
-      "from": "2026-12-18T05:01:56+00:00",
-      "to": "2026-12-18T11:11:40+00:00"
-    },
-    "UCWsDFcIhY2DBi3GB5uykGXA": {
-      "before": 63900000,
-      "after": 64000000,
-      "from": "2026-12-18T05:01:56+00:00",
-      "to": "2026-12-18T11:11:40+00:00"
+    "UC56gTxNs4f9xZ7Pa2i5xNzg": {
+      "before": 74100000,
+      "after": 74200000,
+      "from": "2026-12-18T11:11:40+00:00",
+      "to": "2026-12-18T16:49:54+00:00"
     }
   }
 }
