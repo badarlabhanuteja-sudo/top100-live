@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T23:56:10+00:00",
+  "updated": "2026-12-18T05:01:56+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -204,7 +204,7 @@
     {
       "id": "UCJrDMFOdv1I2k8n9oK_V21w",
       "name": "Tips Official",
-      "subscribers": 82900000,
+      "subscribers": 83000000,
       "avatar": "https://yt3.ggpht.com/zSQrmF-U4JwDv9QalTMOuEEWjGDjM9LvNgahKGGks6WKhe6XEOFf2C4ErQ-1-J9o2wFrHtIw5A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -414,7 +414,7 @@
     {
       "id": "UCd5ApCORQsMOZZz5E9oVeFA",
       "name": "Alfredo Larin",
-      "subscribers": 61100000,
+      "subscribers": 61200000,
       "avatar": "https://yt3.ggpht.com/riUnRk7aFeEFY2jTn4YdTgccTWLLF0Ox1rphjruEQawTin6tddLE1C-Jva2T8k_xs6qA1FSbqA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,10 +606,16 @@
   ],
   "trends": {
     "UCJrDMFOdv1I2k8n9oK_V21w": {
-      "before": 83000000,
-      "after": 82900000,
-      "from": "2026-12-17T20:37:40+00:00",
-      "to": "2026-12-17T23:56:10+00:00"
+      "before": 82900000,
+      "after": 83000000,
+      "from": "2026-12-17T23:56:10+00:00",
+      "to": "2026-12-18T05:01:56+00:00"
+    },
+    "UCd5ApCORQsMOZZz5E9oVeFA": {
+      "before": 61100000,
+      "after": 61200000,
+      "from": "2026-12-17T23:56:10+00:00",
+      "to": "2026-12-18T05:01:56+00:00"
     }
   }
 }
