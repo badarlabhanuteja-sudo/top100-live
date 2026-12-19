@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T05:39:44+00:00",
+  "updated": "2026-12-19T11:04:03+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -402,7 +402,7 @@
     {
       "id": "UCMgapddJymOC6MBOiOqia1A",
       "name": "आचार्य प्रशान्त - Acharya Prashant",
-      "subscribers": 61200000,
+      "subscribers": 61300000,
       "avatar": "https://yt3.ggpht.com/bRu42aqD97lGIE1fbNdynRD0iTC00FJGfjmEldxJN5UlqiQCTcJcmscaZ4edjgchQ4QEAFEcZg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -588,7 +588,7 @@
     {
       "id": "UCSiDGb0MnHFGjs4E2WKvShw",
       "name": "MR. INDIAN HACKER",
-      "subscribers": 54300000,
+      "subscribers": 54400000,
       "avatar": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,17 @@
     }
   ],
   "trends": {
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 88800000,
-      "after": 88900000,
-      "from": "2026-12-19T00:23:35+00:00",
-      "to": "2026-12-19T05:39:44+00:00"
+    "UCMgapddJymOC6MBOiOqia1A": {
+      "before": 61200000,
+      "after": 61300000,
+      "from": "2026-12-19T05:39:44+00:00",
+      "to": "2026-12-19T11:04:03+00:00"
     },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 84200000,
-      "after": 84300000,
-      "from": "2026-12-19T00:23:35+00:00",
-      "to": "2026-12-19T05:39:44+00:00"
+    "UCSiDGb0MnHFGjs4E2WKvShw": {
+      "before": 54300000,
+      "after": 54400000,
+      "from": "2026-12-19T05:39:44+00:00",
+      "to": "2026-12-19T11:04:03+00:00"
     }
   }
 }
