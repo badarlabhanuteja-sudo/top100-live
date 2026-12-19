@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:43:27+00:00",
+  "updated": "2026-12-19T22:35:46+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -604,18 +604,5 @@
       "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
-  "trends": {
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 84400000,
-      "after": 84500000,
-      "from": "2026-12-19T15:56:45+00:00",
-      "to": "2026-12-19T19:43:27+00:00"
-    },
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 92100000,
-      "after": 92200000,
-      "from": "2026-12-19T15:56:45+00:00",
-      "to": "2026-12-19T19:43:27+00:00"
-    }
-  }
+  "trends": {}
 }
