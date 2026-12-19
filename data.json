@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T21:03:06+00:00",
+  "updated": "2026-12-19T00:23:35+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -498,7 +498,7 @@
     {
       "id": "UCYiGq8XF7YQD00x7wAd62Zg",
       "name": "JuegaGerman",
-      "subscribers": 57100000,
+      "subscribers": 57200000,
       "avatar": "https://yt3.ggpht.com/vOsrLzWD4z1dbr470nEXydi3Kb55jW6YqcpQiq1LHyj9IvElga7zBHEfqFZvC26BRKmQimEbiA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,23 +605,11 @@
     }
   ],
   "trends": {
-    "UCqJ5zFEED1hWs0KNQCQuYdQ": {
-      "before": 58800000,
-      "after": 58900000,
-      "from": "2026-12-18T16:49:54+00:00",
-      "to": "2026-12-18T21:03:06+00:00"
-    },
-    "UCRm96I5kmb_iGFofE5N691w": {
-      "before": 54500000,
-      "after": 54600000,
-      "from": "2026-12-18T16:49:54+00:00",
-      "to": "2026-12-18T21:03:06+00:00"
-    },
-    "UCyI6QRxXArFsfWlMdvoG2hw": {
-      "before": 54200000,
-      "after": 54300000,
-      "from": "2026-12-18T16:49:54+00:00",
-      "to": "2026-12-18T21:03:06+00:00"
+    "UCYiGq8XF7YQD00x7wAd62Zg": {
+      "before": 57100000,
+      "after": 57200000,
+      "from": "2026-12-18T21:03:06+00:00",
+      "to": "2026-12-19T00:23:35+00:00"
     }
   }
 }
