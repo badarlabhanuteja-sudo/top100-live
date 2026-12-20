@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:11:21+00:00",
+  "updated": "2026-12-20T17:50:06+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64000000,
+      "subscribers": 64100000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -492,7 +492,7 @@
     {
       "id": "UCwHE1kM1CPJd_pI9FQ0-4dg",
       "name": "shfa",
-      "subscribers": 57000000,
+      "subscribers": 57100000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_kR2yABwzXg1bW3X3qVV3euZ3s4pSDNL1PpvdeYAZwP9yo=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -546,7 +546,7 @@
     {
       "id": "UCe6n0z9UbsxYCS8P83f84tw",
       "name": "Sierra & Rhia FAM",
-      "subscribers": 55600000,
+      "subscribers": 55700000,
       "avatar": "https://yt3.ggpht.com/22KWq5Yhu83VPw7IVzKltoTktVVPzE0uS3ypEs3NkOpvKIkgjddQYQuLQB3vzOrJv1yunb-f=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -604,5 +604,24 @@
       "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
-  "trends": {}
+  "trends": {
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64000000,
+      "after": 64100000,
+      "from": "2026-12-20T13:11:21+00:00",
+      "to": "2026-12-20T17:50:06+00:00"
+    },
+    "UCwHE1kM1CPJd_pI9FQ0-4dg": {
+      "before": 57000000,
+      "after": 57100000,
+      "from": "2026-12-20T13:11:21+00:00",
+      "to": "2026-12-20T17:50:06+00:00"
+    },
+    "UCe6n0z9UbsxYCS8P83f84tw": {
+      "before": 55600000,
+      "after": 55700000,
+      "from": "2026-12-20T13:11:21+00:00",
+      "to": "2026-12-20T17:50:06+00:00"
+    }
+  }
 }
