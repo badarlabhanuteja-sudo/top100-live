@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-21T06:27:43+00:00",
+  "updated": "2026-12-21T16:03:18+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
     {
       "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
       "name": "MrBeast",
-      "subscribers": 531000000,
+      "subscribers": 532000000,
       "avatar": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -156,7 +156,7 @@
     {
       "id": "UCLkAepWjdylmXSltofFvsYQ",
       "name": "BANGTANTV",
-      "subscribers": 86700000,
+      "subscribers": 86800000,
       "avatar": "https://yt3.ggpht.com/J3Cj1Pc8AIDgTnVrOEv8lnYTTu3uYFpj6al0boNBHjLS0SRyiKy75XkC_O3ocsBN4_sg9Q_cEA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -330,7 +330,7 @@
     {
       "id": "UC1a2ZCw7tugRZYRMnecNj3A",
       "name": "Celine Dept",
-      "subscribers": 68300000,
+      "subscribers": 68400000,
       "avatar": "https://yt3.ggpht.com/sDAm8ocq7opc6Ik08zsZokx_r7KaKGD3bgX-fpV0omhgJS2tYKnD-9XUXqGI_EjxX1mONdwm1Q=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -420,7 +420,7 @@
     {
       "id": "UCIPPMRA040LQr5QPyJEbmXA",
       "name": "MrBeast Gaming",
-      "subscribers": 63800000,
+      "subscribers": 63900000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,29 @@
     }
   ],
   "trends": {
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 89000000,
-      "after": 89100000,
-      "from": "2026-12-21T00:40:14+00:00",
-      "to": "2026-12-21T06:27:43+00:00"
+    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
+      "before": 531000000,
+      "after": 532000000,
+      "from": "2026-12-21T06:27:43+00:00",
+      "to": "2026-12-21T16:03:18+00:00"
+    },
+    "UCLkAepWjdylmXSltofFvsYQ": {
+      "before": 86700000,
+      "after": 86800000,
+      "from": "2026-12-21T06:27:43+00:00",
+      "to": "2026-12-21T16:03:18+00:00"
+    },
+    "UC1a2ZCw7tugRZYRMnecNj3A": {
+      "before": 68300000,
+      "after": 68400000,
+      "from": "2026-12-21T06:27:43+00:00",
+      "to": "2026-12-21T16:03:18+00:00"
+    },
+    "UCIPPMRA040LQr5QPyJEbmXA": {
+      "before": 63800000,
+      "after": 63900000,
+      "from": "2026-12-21T06:27:43+00:00",
+      "to": "2026-12-21T16:03:18+00:00"
     }
   }
 }
