@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T23:05:39+00:00",
+  "updated": "2026-12-22T03:57:41+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -240,7 +240,7 @@
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78400000,
+      "subscribers": 78500000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -306,7 +306,7 @@
     {
       "id": "UCOnIJiQuk1fDSp6p1GCZy3A",
       "name": "YOLO AVENTURAS",
-      "subscribers": 71700000,
+      "subscribers": 71800000,
       "avatar": "https://yt3.ggpht.com/HQxiT9cSTTGX3rBWrZB8AQIQv3XW85UfvHnRZh9_R1VeO_UiXe9Ad15VFZKLi27PJ5pggAyPinc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -384,7 +384,7 @@
     {
       "id": "UC4-79UOlP48-QNGgCko5p2g",
       "name": "MrBeast 2",
-      "subscribers": 64200000,
+      "subscribers": 64300000,
       "avatar": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,23 @@
     }
   ],
   "trends": {
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 84700000,
-      "after": 84800000,
-      "from": "2026-12-21T16:03:18+00:00",
-      "to": "2026-12-21T23:05:39+00:00"
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78400000,
+      "after": 78500000,
+      "from": "2026-12-21T23:05:39+00:00",
+      "to": "2026-12-22T03:57:41+00:00"
     },
-    "UCe9JSDmyqNgA_l2BzGHq1Ug": {
-      "before": 74800000,
-      "after": 74900000,
-      "from": "2026-12-21T16:03:18+00:00",
-      "to": "2026-12-21T23:05:39+00:00"
+    "UCOnIJiQuk1fDSp6p1GCZy3A": {
+      "before": 71700000,
+      "after": 71800000,
+      "from": "2026-12-21T23:05:39+00:00",
+      "to": "2026-12-22T03:57:41+00:00"
     },
-    "UCEeEQxm6qc_qaTE7qTV5aLQ": {
-      "before": 55800000,
-      "after": 55900000,
-      "from": "2026-12-21T16:03:18+00:00",
-      "to": "2026-12-21T23:05:39+00:00"
-    },
-    "UCbGPgvNunvclTypPtL3sa0w": {
-      "before": 53300000,
-      "after": 53400000,
-      "from": "2026-12-21T16:03:18+00:00",
-      "to": "2026-12-21T23:05:39+00:00"
+    "UC4-79UOlP48-QNGgCko5p2g": {
+      "before": 64200000,
+      "after": 64300000,
+      "from": "2026-12-21T23:05:39+00:00",
+      "to": "2026-12-22T03:57:41+00:00"
     }
   }
 }
