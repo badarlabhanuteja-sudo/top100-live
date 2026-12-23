@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:38:32+00:00",
+  "updated": "2026-12-23T22:16:30+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 85100000,
+      "subscribers": 85200000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -420,7 +420,7 @@
     {
       "id": "UCIPPMRA040LQr5QPyJEbmXA",
       "name": "MrBeast Gaming",
-      "subscribers": 63900000,
+      "subscribers": 64000000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -582,7 +582,7 @@
     {
       "id": "UCX8pnu3DYUnx8qy8V_c6oHg",
       "name": "Techno Gamerz",
-      "subscribers": 54400000,
+      "subscribers": 54300000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSh0doIgogNhhpzLcRYEMRorZefkBUe_6LYOWnLgzSyFc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,28 +606,22 @@
   ],
   "trends": {
     "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 85000000,
-      "after": 85100000,
-      "from": "2026-12-23T10:46:44+00:00",
-      "to": "2026-12-23T17:38:32+00:00"
-    },
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 92200000,
-      "after": 92300000,
-      "from": "2026-12-23T10:46:44+00:00",
-      "to": "2026-12-23T17:38:32+00:00"
-    },
-    "UCWsDFcIhY2DBi3GB5uykGXA": {
-      "before": 64100000,
-      "after": 64200000,
-      "from": "2026-12-23T10:46:44+00:00",
-      "to": "2026-12-23T17:38:32+00:00"
+      "before": 85100000,
+      "after": 85200000,
+      "from": "2026-12-23T17:38:32+00:00",
+      "to": "2026-12-23T22:16:30+00:00"
     },
     "UCX8pnu3DYUnx8qy8V_c6oHg": {
-      "before": 54300000,
-      "after": 54400000,
-      "from": "2026-12-23T10:46:44+00:00",
-      "to": "2026-12-23T17:38:32+00:00"
+      "before": 54400000,
+      "after": 54300000,
+      "from": "2026-12-23T17:38:32+00:00",
+      "to": "2026-12-23T22:16:30+00:00"
+    },
+    "UCIPPMRA040LQr5QPyJEbmXA": {
+      "before": 63900000,
+      "after": 64000000,
+      "from": "2026-12-23T17:38:32+00:00",
+      "to": "2026-12-23T22:16:30+00:00"
     }
   }
 }
