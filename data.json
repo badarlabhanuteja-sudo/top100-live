@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T10:46:44+00:00",
+  "updated": "2026-12-23T17:38:32+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -150,7 +150,7 @@
     {
       "id": "UCL5nlHWXVLeOsSjKH2fhmsg",
       "name": "KL BRO Biju Rithvik",
-      "subscribers": 92200000,
+      "subscribers": 92300000,
       "avatar": "https://yt3.ggpht.com/5Q5NTVd5rWCnzlhJj6L2b_OAFlygH2g0lU9VSkq057jY3zP_Qc-2FO69JIgmLHNAOsnAaqCPvQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 85000000,
+      "subscribers": 85100000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64100000,
+      "subscribers": 64200000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -582,7 +582,7 @@
     {
       "id": "UCX8pnu3DYUnx8qy8V_c6oHg",
       "name": "Techno Gamerz",
-      "subscribers": 54300000,
+      "subscribers": 54400000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_mSh0doIgogNhhpzLcRYEMRorZefkBUe_6LYOWnLgzSyFc=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,28 +606,28 @@
   ],
   "trends": {
     "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 84900000,
-      "after": 85000000,
-      "from": "2026-12-23T03:24:53+00:00",
-      "to": "2026-12-23T10:46:44+00:00"
+      "before": 85000000,
+      "after": 85100000,
+      "from": "2026-12-23T10:46:44+00:00",
+      "to": "2026-12-23T17:38:32+00:00"
     },
-    "UCppHT7SZKKvar4Oc9J4oljQ": {
-      "before": 99700000,
-      "after": 99800000,
-      "from": "2026-12-23T03:24:53+00:00",
-      "to": "2026-12-23T10:46:44+00:00"
+    "UCL5nlHWXVLeOsSjKH2fhmsg": {
+      "before": 92200000,
+      "after": 92300000,
+      "from": "2026-12-23T10:46:44+00:00",
+      "to": "2026-12-23T17:38:32+00:00"
     },
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 89200000,
-      "after": 89300000,
-      "from": "2026-12-23T03:24:53+00:00",
-      "to": "2026-12-23T10:46:44+00:00"
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64100000,
+      "after": 64200000,
+      "from": "2026-12-23T10:46:44+00:00",
+      "to": "2026-12-23T17:38:32+00:00"
     },
-    "UCu59yAFE8fM0sVNTipR4edw": {
-      "before": 55800000,
-      "after": 55900000,
-      "from": "2026-12-23T03:24:53+00:00",
-      "to": "2026-12-23T10:46:44+00:00"
+    "UCX8pnu3DYUnx8qy8V_c6oHg": {
+      "before": 54300000,
+      "after": 54400000,
+      "from": "2026-12-23T10:46:44+00:00",
+      "to": "2026-12-23T17:38:32+00:00"
     }
   }
 }
