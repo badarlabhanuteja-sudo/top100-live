@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T22:16:30+00:00",
+  "updated": "2026-12-24T02:47:10+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -54,7 +54,7 @@
     {
       "id": "UCiVs2pnGW5mLIc1jS2nxhjg",
       "name": "김프로KIMPRO",
-      "subscribers": 135000000,
+      "subscribers": 136000000,
       "avatar": "https://yt3.ggpht.com/61lpQx0TizD-UeJSv10975lLAt09xRHu0T8cz_6LnLGFwA_5L-Vz-Qa_GOXsthdkh8G7jXv1oQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 85200000,
+      "subscribers": 85300000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,22 +606,16 @@
   ],
   "trends": {
     "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 85100000,
-      "after": 85200000,
-      "from": "2026-12-23T17:38:32+00:00",
-      "to": "2026-12-23T22:16:30+00:00"
+      "before": 85200000,
+      "after": 85300000,
+      "from": "2026-12-23T22:16:30+00:00",
+      "to": "2026-12-24T02:47:10+00:00"
     },
-    "UCX8pnu3DYUnx8qy8V_c6oHg": {
-      "before": 54400000,
-      "after": 54300000,
-      "from": "2026-12-23T17:38:32+00:00",
-      "to": "2026-12-23T22:16:30+00:00"
-    },
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 63900000,
-      "after": 64000000,
-      "from": "2026-12-23T17:38:32+00:00",
-      "to": "2026-12-23T22:16:30+00:00"
+    "UCiVs2pnGW5mLIc1jS2nxhjg": {
+      "before": 135000000,
+      "after": 136000000,
+      "from": "2026-12-23T22:16:30+00:00",
+      "to": "2026-12-24T02:47:10+00:00"
     }
   }
 }
