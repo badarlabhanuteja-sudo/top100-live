@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T21:56:10+00:00",
+  "updated": "2026-12-25T02:23:40+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86000000,
+      "subscribers": 86100000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -414,7 +414,7 @@
     {
       "id": "UCd5ApCORQsMOZZz5E9oVeFA",
       "name": "Alfredo Larin",
-      "subscribers": 61200000,
+      "subscribers": 61300000,
       "avatar": "https://yt3.ggpht.com/riUnRk7aFeEFY2jTn4YdTgccTWLLF0Ox1rphjruEQawTin6tddLE1C-Jva2T8k_xs6qA1FSbqA=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -480,7 +480,7 @@
     {
       "id": "UClZkHt2kNIgyrTTPnSQV3SA",
       "name": "Get Movies",
-      "subscribers": 57200000,
+      "subscribers": 57300000,
       "avatar": "https://yt3.ggpht.com/LJtHidoRaUOdr8hGP8dsMAWA2k2ETbgkSGBxbF6bGIxV4K5IjEoR0LVnzm_te32fV8esryFI=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -606,16 +606,22 @@
   ],
   "trends": {
     "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 85900000,
-      "after": 86000000,
-      "from": "2026-12-24T16:50:14+00:00",
-      "to": "2026-12-24T21:56:10+00:00"
+      "before": 86000000,
+      "after": 86100000,
+      "from": "2026-12-24T21:56:10+00:00",
+      "to": "2026-12-25T02:23:40+00:00"
     },
-    "UCYLNGLIzMhRTi6ZOLjAPSmw": {
-      "before": 54700000,
-      "after": 54800000,
-      "from": "2026-12-24T16:50:14+00:00",
-      "to": "2026-12-24T21:56:10+00:00"
+    "UCd5ApCORQsMOZZz5E9oVeFA": {
+      "before": 61200000,
+      "after": 61300000,
+      "from": "2026-12-24T21:56:10+00:00",
+      "to": "2026-12-25T02:23:40+00:00"
+    },
+    "UClZkHt2kNIgyrTTPnSQV3SA": {
+      "before": 57200000,
+      "after": 57300000,
+      "from": "2026-12-24T21:56:10+00:00",
+      "to": "2026-12-25T02:23:40+00:00"
     }
   }
 }
