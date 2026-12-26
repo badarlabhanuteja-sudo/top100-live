@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:27:37+00:00",
+  "updated": "2026-12-26T22:58:45+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -420,7 +420,7 @@
     {
       "id": "UCIPPMRA040LQr5QPyJEbmXA",
       "name": "MrBeast Gaming",
-      "subscribers": 64000000,
+      "subscribers": 64100000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_lMiSL6eHqg2dVxvll6mVMeXo1qVak4TZ4_7mEWdobRRCk=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,11 @@
     }
   ],
   "trends": {
-    "UC1ciY6kR3yj3kaKZ6R7ewAg": {
-      "before": 72900000,
-      "after": 73000000,
-      "from": "2026-12-26T15:12:48+00:00",
-      "to": "2026-12-26T19:27:37+00:00"
-    },
-    "UCEdvpU2pFRCVqU6yIPyTpMQ": {
-      "before": 58700000,
-      "after": 58800000,
-      "from": "2026-12-26T15:12:48+00:00",
-      "to": "2026-12-26T19:27:37+00:00"
-    },
-    "UCzoUWqjCbcfWFdOMvoep8FA": {
-      "before": 57400000,
-      "after": 57500000,
-      "from": "2026-12-26T15:12:48+00:00",
-      "to": "2026-12-26T19:27:37+00:00"
-    },
-    "UCyI6QRxXArFsfWlMdvoG2hw": {
-      "before": 54300000,
-      "after": 54400000,
-      "from": "2026-12-26T15:12:48+00:00",
-      "to": "2026-12-26T19:27:37+00:00"
+    "UCIPPMRA040LQr5QPyJEbmXA": {
+      "before": 64000000,
+      "after": 64100000,
+      "from": "2026-12-26T19:27:37+00:00",
+      "to": "2026-12-26T22:58:45+00:00"
     }
   }
 }
