@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T01:50:44+00:00",
+  "updated": "2026-12-26T08:30:03+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -198,7 +198,7 @@
     {
       "id": "UC3IZKseVpdzPSBaWxBxundA",
       "name": "HYBE LABELS",
-      "subscribers": 83500000,
+      "subscribers": 83600000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_l8g0yRFG8xoe_qeqk8Ki9UFy36cB2IjZEWZWz0h7gl-t0=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86400000,
+      "subscribers": 86500000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64200000,
+      "subscribers": 64300000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,23 @@
     }
   ],
   "trends": {
-    "UC1ciY6kR3yj3kaKZ6R7ewAg": {
-      "before": 73000000,
-      "after": 72900000,
-      "from": "2026-12-25T21:41:59+00:00",
-      "to": "2026-12-26T01:50:44+00:00"
+    "UC3IZKseVpdzPSBaWxBxundA": {
+      "before": 83500000,
+      "after": 83600000,
+      "from": "2026-12-26T01:50:44+00:00",
+      "to": "2026-12-26T08:30:03+00:00"
+    },
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 86400000,
+      "after": 86500000,
+      "from": "2026-12-26T01:50:44+00:00",
+      "to": "2026-12-26T08:30:03+00:00"
+    },
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64200000,
+      "after": 64300000,
+      "from": "2026-12-26T01:50:44+00:00",
+      "to": "2026-12-26T08:30:03+00:00"
     }
   }
 }
