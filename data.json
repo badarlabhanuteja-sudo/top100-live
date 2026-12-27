@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T09:20:33+00:00",
+  "updated": "2026-12-27T16:31:14+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -78,7 +78,7 @@
     {
       "id": "UCZs0WwC0Dn_noiQE2BHSTKg",
       "name": "Alejo Igoa",
-      "subscribers": 127000000,
+      "subscribers": 128000000,
       "avatar": "https://yt3.ggpht.com/vvwc5dVu5nXqxqdmUcZTV_c9kUzfSmwHXWqTCanFUVQcgR06_lOM2QD_uNqWH3A8_w40tMfxuQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -132,7 +132,7 @@
     {
       "id": "UCPuEAY09CtdTzFNWuqVZgDw",
       "name": "Topper Guild",
-      "subscribers": 96600000,
+      "subscribers": 96700000,
       "avatar": "https://yt3.ggpht.com/Ce8Rj4Kb89F0zNpA1961oezAXskNSJ9WV_k7fWUAAxRcCzQRUVmwW4S8FhIjwwa4xDpapFJ5Mw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -174,7 +174,7 @@
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 89600000,
+      "subscribers": 89700000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86700000,
+      "subscribers": 86800000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,29 @@
     }
   ],
   "trends": {
-    "UCEdvpU2pFRCVqU6yIPyTpMQ": {
-      "before": 58700000,
-      "after": 58800000,
-      "from": "2026-12-27T02:26:28+00:00",
-      "to": "2026-12-27T09:20:33+00:00"
+    "UCZs0WwC0Dn_noiQE2BHSTKg": {
+      "before": 127000000,
+      "after": 128000000,
+      "from": "2026-12-27T09:20:33+00:00",
+      "to": "2026-12-27T16:31:14+00:00"
     },
-    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
-      "before": 532000000,
-      "after": 533000000,
-      "from": "2026-12-27T02:26:28+00:00",
-      "to": "2026-12-27T09:20:33+00:00"
+    "UCPuEAY09CtdTzFNWuqVZgDw": {
+      "before": 96600000,
+      "after": 96700000,
+      "from": "2026-12-27T09:20:33+00:00",
+      "to": "2026-12-27T16:31:14+00:00"
     },
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 92300000,
-      "after": 92400000,
-      "from": "2026-12-27T02:26:28+00:00",
-      "to": "2026-12-27T09:20:33+00:00"
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "before": 89600000,
+      "after": 89700000,
+      "from": "2026-12-27T09:20:33+00:00",
+      "to": "2026-12-27T16:31:14+00:00"
     },
-    "UCyagEfIN1okQ-s996XAqCFQ": {
-      "before": 82100000,
-      "after": 82200000,
-      "from": "2026-12-27T02:26:28+00:00",
-      "to": "2026-12-27T09:20:33+00:00"
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 86700000,
+      "after": 86800000,
+      "from": "2026-12-27T09:20:33+00:00",
+      "to": "2026-12-27T16:31:14+00:00"
     }
   }
 }
