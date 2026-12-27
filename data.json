@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T22:58:45+00:00",
+  "updated": "2026-12-27T02:26:28+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86600000,
+      "subscribers": 86700000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -450,7 +450,7 @@
     {
       "id": "UCEdvpU2pFRCVqU6yIPyTpMQ",
       "name": "Marshmello",
-      "subscribers": 58800000,
+      "subscribers": 58700000,
       "avatar": "https://yt3.ggpht.com/8IIcdbqCm73VyLlqRDUji_N7PJ7VbL7Z-tIQgLxq7emQFmHUEnGMjAVjrj-hKyiA-FGn7tcZ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,17 @@
     }
   ],
   "trends": {
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 64000000,
-      "after": 64100000,
-      "from": "2026-12-26T19:27:37+00:00",
-      "to": "2026-12-26T22:58:45+00:00"
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 86600000,
+      "after": 86700000,
+      "from": "2026-12-26T22:58:45+00:00",
+      "to": "2026-12-27T02:26:28+00:00"
+    },
+    "UCEdvpU2pFRCVqU6yIPyTpMQ": {
+      "before": 58800000,
+      "after": 58700000,
+      "from": "2026-12-26T22:58:45+00:00",
+      "to": "2026-12-27T02:26:28+00:00"
     }
   }
 }
