@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T16:31:14+00:00",
+  "updated": "2026-12-27T20:57:55+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -348,7 +348,7 @@
     {
       "id": "UCNzmmbXIbMzlqE8nD1PBXfg",
       "name": "Dangal TV Channel",
-      "subscribers": 67700000,
+      "subscribers": 67800000,
       "avatar": "https://yt3.ggpht.com/JIt8cyzUH7FSN5h7bnVf1eWt27cHL6USpl_lkrjx3d831K_U1YLQWvrTO5zMokSPhU1F-RRStg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -390,7 +390,7 @@
     {
       "id": "UCF1JIbMUs6uqoZEY1Haw0GQ",
       "name": "Shemaroo",
-      "subscribers": 62500000,
+      "subscribers": 62600000,
       "avatar": "https://yt3.ggpht.com/JwCl4e4Y9wWwXDanCHu7YSjnLF7dfvQNTbRR3mmYK6CDxr7TEj74mbchbrzjQKBGSoRDjxHtfg=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -546,7 +546,7 @@
     {
       "id": "UCe6n0z9UbsxYCS8P83f84tw",
       "name": "Sierra & Rhia FAM",
-      "subscribers": 55700000,
+      "subscribers": 55800000,
       "avatar": "https://yt3.ggpht.com/22KWq5Yhu83VPw7IVzKltoTktVVPzE0uS3ypEs3NkOpvKIkgjddQYQuLQB3vzOrJv1yunb-f=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,29 +605,23 @@
     }
   ],
   "trends": {
-    "UCZs0WwC0Dn_noiQE2BHSTKg": {
-      "before": 127000000,
-      "after": 128000000,
-      "from": "2026-12-27T09:20:33+00:00",
-      "to": "2026-12-27T16:31:14+00:00"
+    "UCNzmmbXIbMzlqE8nD1PBXfg": {
+      "before": 67700000,
+      "after": 67800000,
+      "from": "2026-12-27T16:31:14+00:00",
+      "to": "2026-12-27T20:57:55+00:00"
     },
-    "UCPuEAY09CtdTzFNWuqVZgDw": {
-      "before": 96600000,
-      "after": 96700000,
-      "from": "2026-12-27T09:20:33+00:00",
-      "to": "2026-12-27T16:31:14+00:00"
+    "UCF1JIbMUs6uqoZEY1Haw0GQ": {
+      "before": 62500000,
+      "after": 62600000,
+      "from": "2026-12-27T16:31:14+00:00",
+      "to": "2026-12-27T20:57:55+00:00"
     },
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 89600000,
-      "after": 89700000,
-      "from": "2026-12-27T09:20:33+00:00",
-      "to": "2026-12-27T16:31:14+00:00"
-    },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 86700000,
-      "after": 86800000,
-      "from": "2026-12-27T09:20:33+00:00",
-      "to": "2026-12-27T16:31:14+00:00"
+    "UCe6n0z9UbsxYCS8P83f84tw": {
+      "before": 55700000,
+      "after": 55800000,
+      "from": "2026-12-27T16:31:14+00:00",
+      "to": "2026-12-27T20:57:55+00:00"
     }
   }
 }
