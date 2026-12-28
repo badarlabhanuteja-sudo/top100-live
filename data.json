@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:57:02+00:00",
+  "updated": "2026-12-28T18:53:00+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86900000,
+      "subscribers": 87000000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -354,7 +354,7 @@
     {
       "id": "UC_A7K2dXFsTMAciGmnNxy-Q",
       "name": "Saregama Music",
-      "subscribers": 65900000,
+      "subscribers": 66000000,
       "avatar": "https://yt3.ggpht.com/kzVDg0rujy7laR7qjVTsa7GaiJd6WkQrSlJxDNrhzakH7681kmv7tnoF7VaDmixuYs59QuED8A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64300000,
+      "subscribers": 64400000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -600,9 +600,34 @@
     {
       "id": "UCbGPgvNunvclTypPtL3sa0w",
       "name": "BEN EAGLE",
-      "subscribers": 53600000,
+      "subscribers": 53700000,
       "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
-  "trends": {}
+  "trends": {
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 86900000,
+      "after": 87000000,
+      "from": "2026-12-28T07:57:02+00:00",
+      "to": "2026-12-28T18:53:00+00:00"
+    },
+    "UC_A7K2dXFsTMAciGmnNxy-Q": {
+      "before": 65900000,
+      "after": 66000000,
+      "from": "2026-12-28T07:57:02+00:00",
+      "to": "2026-12-28T18:53:00+00:00"
+    },
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64300000,
+      "after": 64400000,
+      "from": "2026-12-28T07:57:02+00:00",
+      "to": "2026-12-28T18:53:00+00:00"
+    },
+    "UCbGPgvNunvclTypPtL3sa0w": {
+      "before": 53600000,
+      "after": 53700000,
+      "from": "2026-12-28T07:57:02+00:00",
+      "to": "2026-12-28T18:53:00+00:00"
+    }
+  }
 }
