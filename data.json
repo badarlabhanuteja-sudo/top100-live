@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T20:57:55+00:00",
+  "updated": "2026-12-28T00:53:28+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 86800000,
+      "subscribers": 86900000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,23 +605,11 @@
     }
   ],
   "trends": {
-    "UCNzmmbXIbMzlqE8nD1PBXfg": {
-      "before": 67700000,
-      "after": 67800000,
-      "from": "2026-12-27T16:31:14+00:00",
-      "to": "2026-12-27T20:57:55+00:00"
-    },
-    "UCF1JIbMUs6uqoZEY1Haw0GQ": {
-      "before": 62500000,
-      "after": 62600000,
-      "from": "2026-12-27T16:31:14+00:00",
-      "to": "2026-12-27T20:57:55+00:00"
-    },
-    "UCe6n0z9UbsxYCS8P83f84tw": {
-      "before": 55700000,
-      "after": 55800000,
-      "from": "2026-12-27T16:31:14+00:00",
-      "to": "2026-12-27T20:57:55+00:00"
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 86800000,
+      "after": 86900000,
+      "from": "2026-12-27T20:57:55+00:00",
+      "to": "2026-12-28T00:53:28+00:00"
     }
   }
 }
