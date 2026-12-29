@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:52:06+00:00",
+  "updated": "2026-12-29T23:25:34+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -516,7 +516,7 @@
     {
       "id": "UCEeEQxm6qc_qaTE7qTV5aLQ",
       "name": "HUM TV",
-      "subscribers": 55900000,
+      "subscribers": 56000000,
       "avatar": "https://yt3.ggpht.com/zA-EJBUBG8nI8atakCCYgxw6c42fzoxDgIK_3bao7CRZaOR3aBc02VciNymKFMJxYPmQKnnL=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,41 +605,11 @@
     }
   ],
   "trends": {
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 87100000,
-      "after": 87200000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
-    },
-    "UCVNouUw3d3l5JYVCxhAQXKA": {
-      "before": 78600000,
-      "after": 78700000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
-    },
-    "UC4wEPe5mrHGAUjjTfXH_C-Q": {
-      "before": 77500000,
-      "after": 77600000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
-    },
-    "UC_A7K2dXFsTMAciGmnNxy-Q": {
-      "before": 65900000,
-      "after": 66000000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
-    },
-    "UC4-79UOlP48-QNGgCko5p2g": {
-      "before": 64400000,
-      "after": 64500000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
-    },
-    "UCSiDGb0MnHFGjs4E2WKvShw": {
-      "before": 54400000,
-      "after": 54500000,
-      "from": "2026-12-29T09:56:22+00:00",
-      "to": "2026-12-29T17:52:06+00:00"
+    "UCEeEQxm6qc_qaTE7qTV5aLQ": {
+      "before": 55900000,
+      "after": 56000000,
+      "from": "2026-12-29T17:52:06+00:00",
+      "to": "2026-12-29T23:25:34+00:00"
     }
   }
 }
