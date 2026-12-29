@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:56:22+00:00",
+  "updated": "2026-12-29T17:52:06+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -234,19 +234,19 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 87100000,
+      "subscribers": 87200000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78600000,
+      "subscribers": 78700000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
       "id": "UC4wEPe5mrHGAUjjTfXH_C-Q",
       "name": "Anaya Kandhal",
-      "subscribers": 77500000,
+      "subscribers": 77600000,
       "avatar": "https://yt3.ggpht.com/Wf_SW1J54YH3ZahhvU7CtF9V_IooNAVzQTkHtgxpHkfJSssWFEs_WR6qXGwieEbvLyUjdNtY=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -354,7 +354,7 @@
     {
       "id": "UC_A7K2dXFsTMAciGmnNxy-Q",
       "name": "Saregama Music",
-      "subscribers": 65900000,
+      "subscribers": 66000000,
       "avatar": "https://yt3.ggpht.com/kzVDg0rujy7laR7qjVTsa7GaiJd6WkQrSlJxDNrhzakH7681kmv7tnoF7VaDmixuYs59QuED8A=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -384,7 +384,7 @@
     {
       "id": "UC4-79UOlP48-QNGgCko5p2g",
       "name": "MrBeast 2",
-      "subscribers": 64400000,
+      "subscribers": 64500000,
       "avatar": "https://yt3.ggpht.com/Jd7IA_TOGrW-oXKgX-m5CBJB0tqMemQ-zhZZYmCJxF4w06dcNREG89dHbR_GGLra1TzSJqoKjFM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -588,7 +588,7 @@
     {
       "id": "UCSiDGb0MnHFGjs4E2WKvShw",
       "name": "MR. INDIAN HACKER",
-      "subscribers": 54400000,
+      "subscribers": 54500000,
       "avatar": "https://yt3.ggpht.com/LEbgOamka985TcXWUMeAVOzx3c0AZCyYjiiK-kb8uONftdu9yP3NPBL0Hr1-MuftF-fNKoQP=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -601,27 +601,45 @@
       "id": "UCbGPgvNunvclTypPtL3sa0w",
       "name": "BEN EAGLE",
       "subscribers": 53700000,
-      "avatar": "https://yt3.ggpht.com/Nxc-2er6RVYauwT5Up8T2ykdQojoENRK-dE94CSXANKNKvZHsBHSpqXm_4p1mmgAxXTKOcoZ=s240-c-k-c0x00ffffff-no-rj"
+      "avatar": "https://yt3.ggpht.com/t7YJdjbZlIJgvTCyG5jNyMLJZHvttvhyGxMgOKDW7B5NtFpmUg__7XYdnbiSFO_cU7E3atrH9xo=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
   "trends": {
-    "UCLkAepWjdylmXSltofFvsYQ": {
-      "before": 86900000,
-      "after": 87000000,
-      "from": "2026-12-29T02:18:15+00:00",
-      "to": "2026-12-29T09:56:22+00:00"
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 87100000,
+      "after": 87200000,
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
     },
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 89700000,
-      "after": 89800000,
-      "from": "2026-12-29T02:18:15+00:00",
-      "to": "2026-12-29T09:56:22+00:00"
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78600000,
+      "after": 78700000,
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
     },
-    "UCWsDFcIhY2DBi3GB5uykGXA": {
+    "UC4wEPe5mrHGAUjjTfXH_C-Q": {
+      "before": 77500000,
+      "after": 77600000,
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
+    },
+    "UC_A7K2dXFsTMAciGmnNxy-Q": {
+      "before": 65900000,
+      "after": 66000000,
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
+    },
+    "UC4-79UOlP48-QNGgCko5p2g": {
       "before": 64400000,
       "after": 64500000,
-      "from": "2026-12-29T02:18:15+00:00",
-      "to": "2026-12-29T09:56:22+00:00"
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
+    },
+    "UCSiDGb0MnHFGjs4E2WKvShw": {
+      "before": 54400000,
+      "after": 54500000,
+      "from": "2026-12-29T09:56:22+00:00",
+      "to": "2026-12-29T17:52:06+00:00"
     }
   }
 }
