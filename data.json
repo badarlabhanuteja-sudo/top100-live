@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T03:42:12+00:00",
+  "updated": "2026-12-30T11:20:47+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -174,7 +174,7 @@
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 89800000,
+      "subscribers": 89900000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 87200000,
+      "subscribers": 87300000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,17 @@
     }
   ],
   "trends": {
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 64100000,
-      "after": 64200000,
-      "from": "2026-12-29T23:25:34+00:00",
-      "to": "2026-12-30T03:42:12+00:00"
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "before": 89800000,
+      "after": 89900000,
+      "from": "2026-12-30T03:42:12+00:00",
+      "to": "2026-12-30T11:20:47+00:00"
+    },
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 87200000,
+      "after": 87300000,
+      "from": "2026-12-30T03:42:12+00:00",
+      "to": "2026-12-30T11:20:47+00:00"
     }
   }
 }
