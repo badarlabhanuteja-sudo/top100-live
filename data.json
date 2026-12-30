@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:20:47+00:00",
+  "updated": "2026-12-30T18:41:17+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -468,7 +468,7 @@
     {
       "id": "UC9CoOnJkIBMdeijd9qYoT_g",
       "name": "Ariana Grande",
-      "subscribers": 58500000,
+      "subscribers": 58600000,
       "avatar": "https://yt3.ggpht.com/hK5f1t-mCu2WrNg3WPSrS5rySMl-wT0z3wNZuIWvC3gPtM4glWNszP0LthUxBcZVxgWVs6rq=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -552,7 +552,7 @@
     {
       "id": "UCRm96I5kmb_iGFofE5N691w",
       "name": "T-Series Bollywood Classics",
-      "subscribers": 54600000,
+      "subscribers": 54700000,
       "avatar": "https://yt3.ggpht.com/gmC_qPleYtmSRfm2cpMMFARltMfwoCr9ZqhDe3Y9flc1kb9a5jLSFJShvhHgP0QipA5X5ZV0BQ=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,17 @@
     }
   ],
   "trends": {
-    "UCY1kMZp36IQSyNx_9h4mpCg": {
-      "before": 89800000,
-      "after": 89900000,
-      "from": "2026-12-30T03:42:12+00:00",
-      "to": "2026-12-30T11:20:47+00:00"
+    "UC9CoOnJkIBMdeijd9qYoT_g": {
+      "before": 58500000,
+      "after": 58600000,
+      "from": "2026-12-30T11:20:47+00:00",
+      "to": "2026-12-30T18:41:17+00:00"
     },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 87200000,
-      "after": 87300000,
-      "from": "2026-12-30T03:42:12+00:00",
-      "to": "2026-12-30T11:20:47+00:00"
+    "UCRm96I5kmb_iGFofE5N691w": {
+      "before": 54600000,
+      "after": 54700000,
+      "from": "2026-12-30T11:20:47+00:00",
+      "to": "2026-12-30T18:41:17+00:00"
     }
   }
 }
