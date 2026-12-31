@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T06:43:37+00:00",
+  "updated": "2026-12-31T14:57:12+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -288,7 +288,7 @@
     {
       "id": "UCbTLwN10NoCU4WDzLf1JMOA",
       "name": "YRF",
-      "subscribers": 73300000,
+      "subscribers": 73400000,
       "avatar": "https://yt3.ggpht.com/ukiLOR2xcRjb4vEfv_DvcTU-5WgGyhwL3w1jQxvTBVdMbBlrtDopxKwg8Scs66C8nFgXu-cl=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64500000,
+      "subscribers": 64600000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -600,34 +600,28 @@
     {
       "id": "UCbGPgvNunvclTypPtL3sa0w",
       "name": "BEN EAGLE",
-      "subscribers": 53700000,
+      "subscribers": 53800000,
       "avatar": "https://yt3.ggpht.com/t7YJdjbZlIJgvTCyG5jNyMLJZHvttvhyGxMgOKDW7B5NtFpmUg__7XYdnbiSFO_cU7E3atrH9xo=s240-c-k-c0x00ffffff-no-rj"
     }
   ],
   "trends": {
-    "UCL5nlHWXVLeOsSjKH2fhmsg": {
-      "before": 92400000,
-      "after": 92500000,
-      "from": "2026-12-31T00:08:47+00:00",
-      "to": "2026-12-31T06:43:37+00:00"
+    "UCbTLwN10NoCU4WDzLf1JMOA": {
+      "before": 73300000,
+      "after": 73400000,
+      "from": "2026-12-31T06:43:37+00:00",
+      "to": "2026-12-31T14:57:12+00:00"
     },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 87300000,
-      "after": 87400000,
-      "from": "2026-12-31T00:08:47+00:00",
-      "to": "2026-12-31T06:43:37+00:00"
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64500000,
+      "after": 64600000,
+      "from": "2026-12-31T06:43:37+00:00",
+      "to": "2026-12-31T14:57:12+00:00"
     },
-    "UCd5ApCORQsMOZZz5E9oVeFA": {
-      "before": 61300000,
-      "after": 61400000,
-      "from": "2026-12-31T00:08:47+00:00",
-      "to": "2026-12-31T06:43:37+00:00"
-    },
-    "UCXbYlU08sOTBktOtjVsvR6w": {
-      "before": 59000000,
-      "after": 58900000,
-      "from": "2026-12-31T00:08:47+00:00",
-      "to": "2026-12-31T06:43:37+00:00"
+    "UCbGPgvNunvclTypPtL3sa0w": {
+      "before": 53700000,
+      "after": 53800000,
+      "from": "2026-12-31T06:43:37+00:00",
+      "to": "2026-12-31T14:57:12+00:00"
     }
   }
 }
