@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T02:03:34+00:00",
+  "updated": "2027-01-01T09:54:33+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -174,7 +174,7 @@
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 89900000,
+      "subscribers": 90000000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -234,7 +234,7 @@
     {
       "id": "UCoQm-PeHC-cbJclKJYJ8LzA",
       "name": "Fede Vigevani",
-      "subscribers": 87400000,
+      "subscribers": 87500000,
       "avatar": "https://yt3.ggpht.com/YZ7gOQ8piWHJELvXxq0p2rIb942UdvBCy27y6DwTxE2-t_y7Iemd4vM17QmLMJra82s5gxzlL_s=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -252,7 +252,7 @@
     {
       "id": "UC6QZ_ss3i_8qLV_RczPZBkw",
       "name": "ISSEI / いっせい",
-      "subscribers": 75600000,
+      "subscribers": 75500000,
       "avatar": "https://yt3.ggpht.com/WQJfAcYaEL-sQ7LcF86SHG-T4u9zjiSScvdFxh73GCFJKleVcTakwZaqMhsGdZ64gfccQ2gn4Q=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,11 +605,23 @@
     }
   ],
   "trends": {
-    "UCt4t-jeY85JegMlZ-E5UWtA": {
-      "before": 75800000,
-      "after": 75700000,
-      "from": "2026-12-31T21:18:42+00:00",
-      "to": "2027-01-01T02:03:34+00:00"
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "before": 89900000,
+      "after": 90000000,
+      "from": "2027-01-01T02:03:34+00:00",
+      "to": "2027-01-01T09:54:33+00:00"
+    },
+    "UCoQm-PeHC-cbJclKJYJ8LzA": {
+      "before": 87400000,
+      "after": 87500000,
+      "from": "2027-01-01T02:03:34+00:00",
+      "to": "2027-01-01T09:54:33+00:00"
+    },
+    "UC6QZ_ss3i_8qLV_RczPZBkw": {
+      "before": 75600000,
+      "after": 75500000,
+      "from": "2027-01-01T02:03:34+00:00",
+      "to": "2027-01-01T09:54:33+00:00"
     }
   }
 }
