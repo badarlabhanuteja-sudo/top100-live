@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:18:42+00:00",
+  "updated": "2027-01-01T02:03:34+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -258,7 +258,7 @@
     {
       "id": "UCt4t-jeY85JegMlZ-E5UWtA",
       "name": "Aaj Tak",
-      "subscribers": 75800000,
+      "subscribers": 75700000,
       "avatar": "https://yt3.ggpht.com/e8YzAY8Y5P2a068WGiccAx5gJVZjHtVDnJdKoEkp6vMNSy_LzV8kN7Bn8gRIdOf57y8puxwqOpM=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,17 +605,11 @@
     }
   ],
   "trends": {
-    "UCPuEAY09CtdTzFNWuqVZgDw": {
-      "before": 96700000,
-      "after": 96800000,
-      "from": "2026-12-31T14:57:12+00:00",
-      "to": "2026-12-31T21:18:42+00:00"
-    },
     "UCt4t-jeY85JegMlZ-E5UWtA": {
-      "before": 75700000,
-      "after": 75800000,
-      "from": "2026-12-31T14:57:12+00:00",
-      "to": "2026-12-31T21:18:42+00:00"
+      "before": 75800000,
+      "after": 75700000,
+      "from": "2026-12-31T21:18:42+00:00",
+      "to": "2027-01-01T02:03:34+00:00"
     }
   }
 }
