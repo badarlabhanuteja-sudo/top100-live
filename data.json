@@ -1,12 +1,12 @@
 {
-  "updated": "2027-01-01T18:05:52+00:00",
+  "updated": "2027-01-01T23:49:23+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
     {
       "id": "UCX6OQ3DkcsbYNE6H8uQQuVA",
       "name": "MrBeast",
-      "subscribers": 533000000,
+      "subscribers": 534000000,
       "avatar": "https://yt3.ggpht.com/nxYrc_1_2f77DoBadyxMTmv7ZpRZapHR5jbuYe7PlPd5cIRJxtNNEYyOC0ZsxaDyJJzXrnJiuDE=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -330,7 +330,7 @@
     {
       "id": "UC1a2ZCw7tugRZYRMnecNj3A",
       "name": "Celine Dept",
-      "subscribers": 68400000,
+      "subscribers": 68500000,
       "avatar": "https://yt3.ggpht.com/sDAm8ocq7opc6Ik08zsZokx_r7KaKGD3bgX-fpV0omhgJS2tYKnD-9XUXqGI_EjxX1mONdwm1Q=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,35 +605,17 @@
     }
   ],
   "trends": {
-    "UC6QZ_ss3i_8qLV_RczPZBkw": {
-      "before": 75500000,
-      "after": 75600000,
-      "from": "2027-01-01T09:54:33+00:00",
-      "to": "2027-01-01T18:05:52+00:00"
+    "UCX6OQ3DkcsbYNE6H8uQQuVA": {
+      "before": 533000000,
+      "after": 534000000,
+      "from": "2027-01-01T18:05:52+00:00",
+      "to": "2027-01-01T23:49:23+00:00"
     },
-    "UCt4t-jeY85JegMlZ-E5UWtA": {
-      "before": 75700000,
-      "after": 75800000,
-      "from": "2027-01-01T09:54:33+00:00",
-      "to": "2027-01-01T18:05:52+00:00"
-    },
-    "UCP6uH_XlsxrXwZQ4DlqbqPg": {
-      "before": 75200000,
-      "after": 75300000,
-      "from": "2027-01-01T09:54:33+00:00",
-      "to": "2027-01-01T18:05:52+00:00"
-    },
-    "UC22nIfOTM7KLIQuFGMKzQbg": {
-      "before": 71300000,
-      "after": 71400000,
-      "from": "2027-01-01T09:54:33+00:00",
-      "to": "2027-01-01T18:05:52+00:00"
-    },
-    "UCQ7x25F6YXY9DvGeHFxLhRQ": {
-      "before": 54600000,
-      "after": 54700000,
-      "from": "2027-01-01T09:54:33+00:00",
-      "to": "2027-01-01T18:05:52+00:00"
+    "UC1a2ZCw7tugRZYRMnecNj3A": {
+      "before": 68400000,
+      "after": 68500000,
+      "from": "2027-01-01T18:05:52+00:00",
+      "to": "2027-01-01T23:49:23+00:00"
     }
   }
 }
