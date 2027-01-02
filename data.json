@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T05:51:52+00:00",
+  "updated": "2027-01-02T13:28:44+00:00",
   "source": "https://top.communitrics.com/top-100-most-subscribed-youtube-channels",
   "note": "Initial roster and subscriber-count snapshot from source; subsequent refreshes use the YouTube Data API. Ranking is only among these 100 channels.",
   "channels": [
@@ -174,7 +174,7 @@
     {
       "id": "UCY1kMZp36IQSyNx_9h4mpCg",
       "name": "Mark Rober",
-      "subscribers": 90000000,
+      "subscribers": 90100000,
       "avatar": "https://yt3.ggpht.com/ytc/AIdro_ksXY2REjZ6gYKSgnWT5jC_zT9mX900vyFtVinR8KbHww=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -240,7 +240,7 @@
     {
       "id": "UCVNouUw3d3l5JYVCxhAQXKA",
       "name": "Bispo Bruno Leonardo",
-      "subscribers": 78700000,
+      "subscribers": 78800000,
       "avatar": "https://yt3.ggpht.com/kako4v5Eu3Xjm2RhoR5AsRnohS8GXTWOyu_bShBo98pKnwDmwv7Vdr2QLHptLJHkjgYuNhDD=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -396,7 +396,7 @@
     {
       "id": "UCWsDFcIhY2DBi3GB5uykGXA",
       "name": "IShowSpeed",
-      "subscribers": 64600000,
+      "subscribers": 64700000,
       "avatar": "https://yt3.ggpht.com/ieK0j0sDqI_AHDwYxZ2Wly07-R7PG4S3YMtxOWCEe1QH-I0FgimJ92tlydQa6M78YD0VaywCaw=s240-c-k-c0x00ffffff-no-rj"
     },
     {
@@ -605,41 +605,23 @@
     }
   ],
   "trends": {
-    "UCLkAepWjdylmXSltofFvsYQ": {
-      "before": 87000000,
-      "after": 87100000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
+    "UCY1kMZp36IQSyNx_9h4mpCg": {
+      "before": 90000000,
+      "after": 90100000,
+      "from": "2027-01-02T05:51:52+00:00",
+      "to": "2027-01-02T13:28:44+00:00"
     },
-    "UCaayLD9i5x4MmIoVZxXSv_g": {
-      "before": 83800000,
-      "after": 83900000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
+    "UCVNouUw3d3l5JYVCxhAQXKA": {
+      "before": 78700000,
+      "after": 78800000,
+      "from": "2027-01-02T05:51:52+00:00",
+      "to": "2027-01-02T13:28:44+00:00"
     },
-    "UCoQm-PeHC-cbJclKJYJ8LzA": {
-      "before": 87500000,
-      "after": 87600000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
-    },
-    "UCe9JSDmyqNgA_l2BzGHq1Ug": {
-      "before": 74900000,
-      "after": 75000000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
-    },
-    "UC56gTxNs4f9xZ7Pa2i5xNzg": {
-      "before": 74300000,
-      "after": 74400000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
-    },
-    "UCIPPMRA040LQr5QPyJEbmXA": {
-      "before": 64200000,
-      "after": 64300000,
-      "from": "2027-01-01T23:49:23+00:00",
-      "to": "2027-01-02T05:51:52+00:00"
+    "UCWsDFcIhY2DBi3GB5uykGXA": {
+      "before": 64600000,
+      "after": 64700000,
+      "from": "2027-01-02T05:51:52+00:00",
+      "to": "2027-01-02T13:28:44+00:00"
     }
   }
 }
